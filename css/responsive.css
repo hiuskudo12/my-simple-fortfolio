@@ -1,0 +1,121 @@
+/* 
+    Desktop
+*/
+@media (max-width: 1536px) {
+  .container {
+    max-width: 1440px;
+  }
+  
+}
+
+@media (max-width: 1440px) {
+  .container {
+    max-width: 1028px;
+  }
+}
+
+/* 
+    Tablet & small laptop
+*/
+
+@media (max-width: 1280px) {
+  .container {
+    max-width: 1024px;
+  }
+
+  section {
+    margin-top: 80px;
+    margin-bottom: 80px;
+  }
+
+  .header__container {
+    flex-direction: column;
+  }
+
+  .header__column--left {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .header__container--left {
+    align-items: center;
+
+    & p {
+      text-align: center;
+      max-width: 320px;
+    }
+  }
+  .header__column--right {
+    text-align: center;
+    align-items: center;
+  }
+  .softSkills__book--icons {
+    display: none;
+  }
+}
+
+/* 
+    Phone
+*/
+
+@media (max-width: 640px) {
+  :root {
+    font-size: 14px;
+    line-height: 16px;
+  }
+
+  .container {
+    max-width: 475px;
+    padding: 0 1rem;
+  }
+
+  header {
+    margin-top: 20px;
+  }
+
+  .header__badge--container {
+    flex-direction: column;
+  }
+
+  /* Footer */
+  /* footer {
+    padding: 0;
+  } */
+}
+
+/* 
+    small tablet
+*/
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 640px;
+  }
+  /* About me */
+  .aboutMe__section {
+    margin: 80px auto;
+    & img {
+      display: none;
+    }
+  }
+  .section__title {
+    font-size: 2rem;
+    line-height: 2.5rem;
+    text-align: center;
+  }
+  
+
+  /* Skills */
+  .skills__grid--container {
+    /* 1 hàng có 1 cột và cột đó chiếm tối thiểu là */
+    grid-template-columns: repeat(1, minmax(200px, 1fr));
+    grid-template-rows: repeat(2, 280px, auto);
+    grid-auto-rows: minmax(280px, auto); /*Hàng mới có kích thước tối thiểu*/
+    
+    & .skills__grid--item {
+      padding: 1rem 1rem;
+      grid-column: span 1 !important;
+      grid-row: span 1 !important;
+    }
+  }
+}
